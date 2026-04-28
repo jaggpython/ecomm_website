@@ -1,0 +1,9 @@
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+img {
+  max-width: 100%;
+}

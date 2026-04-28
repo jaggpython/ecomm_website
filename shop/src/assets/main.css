@@ -1,0 +1,25 @@
+@import './base.css';
+
+#app {
+  /* max-width: 1200px; */
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Remove default split layout */
+body {
+  margin: 0;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #42b883;
+}
+
+/* Utility */
+.container {
+  padding: 20px;
+}
+
